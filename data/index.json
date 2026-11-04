@@ -1,7 +1,15 @@
 {
-  "generated": "2026-10-16T17:37:21+01:00",
-  "reportCount": 23,
+  "generated": "2026-11-04T22:16:19+00:00",
+  "reportCount": 24,
   "reports": [
+    {
+      "slug": "rag-roadmap-2026-retrieval-evals-agents-in-production",
+      "title": "RAG Roadmap 2026: Retrieval, Evals, Agents in Production",
+      "topic": "RAG roadmap 2026: retrieval, evals, agents in production",
+      "date": "2026-11-04",
+      "status": "full",
+      "summary": "Evals right after the first pipeline, orchestration over naive top-k, simple agent loops, tracing before demos."
+    },
     {
       "slug": "legacy-ultra-vs-x-subscription-ultra",
       "title": "Legacy Ultra vs X Subscription Ultra",

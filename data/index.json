@@ -8,7 +8,8 @@
       "topic": "RAG roadmap 2026: retrieval, evals, agents in production",
       "date": "2026-11-04",
       "status": "full",
-      "summary": "Evals right after the first pipeline, orchestration over naive top-k, simple agent loops, tracing before demos."
+      "summary": "Evals right after the first pipeline, orchestration over naive top-k, simple agent loops, tracing before demos.",
+      "image": "data/infographics/rag-roadmap-2026-retrieval-evals-agents-in-production.png"
     },
     {
       "slug": "legacy-ultra-vs-x-subscription-ultra",

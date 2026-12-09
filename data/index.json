@@ -1,7 +1,15 @@
 {
-  "generated": "2026-11-04T22:16:19+00:00",
-  "reportCount": 24,
+  "generated": "2026-12-09T21:03:46+00:00",
+  "reportCount": 25,
   "reports": [
+    {
+      "slug": "best-family-gift-with-photos",
+      "title": "Best family gift with photos",
+      "topic": "best family gift with photos",
+      "date": "2026-12-09",
+      "status": "full",
+      "summary": "Digital photo frames (Aura, Nixplay, Frameo) vs photo books as a family gift: guide-based findings on plans, storage costs and what works."
+    },
     {
       "slug": "rag-roadmap-2026-retrieval-evals-agents-in-production",
       "title": "RAG Roadmap 2026: Retrieval, Evals, Agents in Production",

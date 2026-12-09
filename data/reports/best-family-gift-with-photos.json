@@ -15,5 +15,6 @@
   ],
   "footerHtml": "<p>✅ All agents reported back! ├─ 🔴 YouTube: 3 videos │ 8,341 views │ 0/3 with transcripts ├─ 🟡 HN: 7 storys │ 364 points │ 371 comments ├─ 🐙 GitHub: 3 items │ 3 reactions │ 1 comments ├─ 🌐 Web: 5 pages - en.wikipedia.org, digitalcameraworld.com, tomsguide.com, pcmag.com, Wired ├─ 🕒 Recent evidence is thin: only 6 of 18 dated items are from the last 7 days. └─ 📎 Raw results saved to ~/last30days/runs/20261209-210224-digital-photo-frame-vs-photo-book-as-a-family-gift-for-paren/report.md</p>",
   "badge": "🌐 last30days v3.26.0 · synced 2026-12-09",
-  "source_raw": "/home/box/last30days/runs/20261209-210224-digital-photo-frame-vs-photo-book-as-a-family-gift-for-paren/digital-photo-frame-raw.md"
+  "source_raw": "/home/box/last30days/runs/20261209-210224-digital-photo-frame-vs-photo-book-as-a-family-gift-for-paren/digital-photo-frame-raw.md",
+  "image": "data/infographics/best-family-gift-with-photos.png"
 }
